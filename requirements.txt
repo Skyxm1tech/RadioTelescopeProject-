@@ -1,0 +1,8 @@
+# Радиотелескоп "Водород-1420"
+# Python зависимости
+
+numpy>=1.24.0
+matplotlib>=3.7.0
+pyrtlsdr>=0.2.2
+pyserial>=3.5
+astropy>=5.0
